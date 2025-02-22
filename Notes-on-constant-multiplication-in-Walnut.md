@@ -37,8 +37,8 @@ which is clearly not the most efficient.
 The "old" Walnut used the binary method or "Russian peasant" method as follows:
 
 To multiply by $k$, recursively compute intermediate automata for multiplication
-by $\left\lfloor \frac{k}{2} \right\rfloor$ and $\left\lceil \frac{k}{2} \right\rceil$, then add the results.  Thus, for multiplication by 10, it would do
-what amounts to
+by $\left\lfloor \frac{k}{2} \right\rfloor$ and $\left\lceil \frac{k}{2} \right\rceil$,
+then add the results.  Thus, for multiplication by 46, it would do what amounts to
 
 ```
 def m2 "z=n+n":
