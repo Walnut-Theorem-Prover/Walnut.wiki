@@ -163,4 +163,4 @@ There might be some other approaches which would speed up things even more in pr
 2. For other numeration systems, more states are needed.  Fibonacci seems to need Theta(k^2), Tribonacci Theta(k^3), and so forth, but even this has not been proved.  In this case it might possibly be worthwhile computing the intermediate results like `$m5` and storing them in a file for future use by later runs of Walnut, so they don't need to be recomputed. You'd have to have some sort of privileged namespace used just by Walnut for this.
 3. The choices we presented here are between doubling (going from `k` to `2k`) or adding 1 (going from `k` to `k+1`).  One could also go from `k` to `k-1`, so (for example) multiplication by 15 could be done by 4 doubling steps follows by a single subtraction, which would likely be faster. One could try to optimize the choice between these three steps.
 
-See http://wwwhomes.uni-bielefeld.de/achim/addition_chain.html for optimal methods for a lot of `k`.
+For optimal methods for a lot of `k`, see the [shortest additions chains](http://wwwhomes.uni-bielefeld.de/achim/addition_chain.html) article.
