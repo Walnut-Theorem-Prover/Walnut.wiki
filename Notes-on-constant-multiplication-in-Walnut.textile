@@ -3,16 +3,21 @@ February 20 2025
 
 When you write an expression like  
 
+```
 $f(46*n)
+```
 
 in Walnut how is it carried out?  "Behind the scenes" what is going on is that first an automaton of two inputs, n and x, is created, such that it accepts if and only if x = 46*n. If we call this automaton $m46 then  $f(46*n) becomes
 
+```
 Ex $m46(n,x) & $f(x)
+```
 
 So the question then becomes, how is an automaton like $m46 constructed?
 
 METHOD 1:  simple iteration (don't use this!)
 
+```
 def m2 "z=n+n":
 def m3 "Ex $m2(n,x) & z=x+n":
 def m4 "Ex $m3(n,x) & z=x+n":
@@ -21,6 +26,7 @@ def m6 "Ex $m5(n,x) & z=x+n":
 ...
 def m45 "Ex $m44(n,x) & z=x+n":
 def m46 "Ex $m45(n,x) & z=x+n":
+```
 
 which is clearly not the most efficient.
 
@@ -30,6 +36,7 @@ To multiply by k, recursively compute intermediate automata for multiplication
 by floor (k/2) and ceiling (k/2), then add the results.  Thus, for multiplication by 10, it would do
 what amounts to
 
+```
 def m2 "z=n+n":
 def m3 "Ex,y $m2(n,x) & z=x+n":
 def m5 "Ex,y $m2(n,x) & $m3(n,y) & z=x+y":
@@ -38,12 +45,14 @@ def m11 "Ex,y $m5(n,x) & $m6(n,y) & z=x+y":
 def m12 "Ex,y $m6(n,x) & $m6(n,y) & z=x+y":
 def m23 "Ex,y $m11(n,x) & $m12(n,y) & z=x+y":
 def m46 "Ex,y $m23(n,x) & $m23(n,y) & z=x+y":
+```
 
 The problem with this is that it forces an "and" between two automata for multiplication by about n/2
 in the last step, which means that we could end up possibly squaring the number of states.
 
 METHOD 3:  The "new" Walnut uses a variation of this that avoids two variables in the quantifier:
 
+```
 def m2 "z=n+n":
 def m4 "Ex $m2(n,x) & $m2(x,z)":
 def m5 "Ex $m4(n,x) & z=x+n":
@@ -52,7 +61,7 @@ def m11 "Ex $m10(n,x) & z=x+n":
 def m22 "Ex $m11(n,x) & $m2(x,z)":
 def m23 "Ex $m22(n,x) & z=x+n":
 def m46 "Ex $m23(n,x) & $m2(x,z)":
-
+```
 
 This can have a very big difference in computing times, particularly when the automaton for
 computing the addition relation is slow, as is the case in "exotic" numeration systems like
@@ -62,6 +71,7 @@ For example, here are some computing times for Tribonacci:
 
 METHOD 1:
 
+```
 def m2 "?msd_trib z=n+n":
 def m3 "?msd_trib Ex $m2(n,x) & z=x+n":
 def m4 "?msd_trib Ex $m3(n,x) & z=x+n":
@@ -108,8 +118,11 @@ def m44 "?msd_trib Ex $m43(n,x) & z=x+n":
 def m45 "?msd_trib Ex $m44(n,x) & z=x+n":
 def m46 "?msd_trib Ex $m45(n,x) & z=x+n":
 Total time:  514522 ms
+```
 
 METHOD 2:
+
+```
 def m2 "?msd_trib z=n+n":
 def m3 "?msd_trib Ex $m2(n,x) & z=x+n":
 def m5 "?msd_trib Ex,y $m2(n,x) & $m3(n,y) & z=x+y":
@@ -119,8 +132,11 @@ def m12 "?msd_trib Ex,y $m6(n,x) & $m6(n,y) & z=x+y":
 def m23 "?msd_trib Ex,y $m11(n,x) & $m12(n,y) & z=x+y":
 def m46 "?msd_trib Ex,y $m23(n,x) & $m23(n,y) & z=x+y":
 Total time:   47454 ms
+```
 
 METHOD 3:
+
+```
 def m2 "?msd_trib z=n+n":
 def m4 "?msd_trib Ex $m2(n,x) & $m2(x,z)":
 def m5 "?msd_trib Ex $m4(n,x) & z=x+n":
@@ -130,6 +146,7 @@ def m22 "?msd_trib Ex $m11(n,x) & $m2(x,z)":
 def m23 "?msd_trib Ex $m22(n,x) & z=x+n":
 def m46 "?msd_trib Ex $m23(n,x) & $m2(x,z)":
 Total time:   24300 ms
+```
 
 I find it difficult to estimate the savings of METHOD 2 over METHOD 3 precisely because we would need to know the structure of the resulting automata, and their number of states, for each numeration system, and I don't think this is even known for Fibonacci (although there is a conjecture for that numeration system).
 
