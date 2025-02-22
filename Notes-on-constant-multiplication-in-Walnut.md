@@ -51,7 +51,7 @@ def m23 "Ex,y $m11(n,x) & $m12(n,y) & z=x+y":
 def m46 "Ex,y $m23(n,x) & $m23(n,y) & z=x+y":
 ```
 
-The problem with this is that it forces an "and" between two automata for multiplication by about $\left\lfloor \frac{n}{2} \right\lfloor$
+The problem with this is that it forces an "and" between two automata for multiplication by about $\left\lfloor \frac{n}{2} \right\rfloor$
 in the last step, which means that we could end up possibly squaring the number of states.
 
 ## Method 3
