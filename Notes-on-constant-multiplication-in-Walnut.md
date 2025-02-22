@@ -1,5 +1,5 @@
-Jeffrey Shallit
-February 20 2025
+| Jeffrey Shallit  |
+| February 20 2025 |
 
 When you write an expression like  
 
