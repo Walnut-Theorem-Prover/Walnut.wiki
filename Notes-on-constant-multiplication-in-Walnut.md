@@ -36,8 +36,8 @@ which is clearly not the most efficient.
 ## Method 2
 The "old" Walnut used the binary method or "Russian peasant" method as follows:
 
-To multiply by k, recursively compute intermediate automata for multiplication
-by floor (k/2) and ceiling (k/2), then add the results.  Thus, for multiplication by 10, it would do
+To multiply by $k$, recursively compute intermediate automata for multiplication
+by $\lfloor \frac{k}{2} \floor$ and $\lceil \frac{k}{2} \rceil$, then add the results.  Thus, for multiplication by 10, it would do
 what amounts to
 
 ```
