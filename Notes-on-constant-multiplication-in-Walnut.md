@@ -15,7 +15,8 @@ Ex $m46(n,x) & $f(x)
 
 So the question then becomes, how is an automaton like `$m46` constructed?
 
-METHOD 1:  simple iteration (don't use this!)
+## Method 1
+simple iteration (don't use this!)
 
 ```
 def m2 "z=n+n":
@@ -30,7 +31,8 @@ def m46 "Ex $m45(n,x) & z=x+n":
 
 which is clearly not the most efficient.
 
-METHOD 2:  The "old" Walnut used the binary method or "Russian peasant" method as follows:
+## Method 2
+The "old" Walnut used the binary method or "Russian peasant" method as follows:
 
 To multiply by k, recursively compute intermediate automata for multiplication
 by floor (k/2) and ceiling (k/2), then add the results.  Thus, for multiplication by 10, it would do
@@ -50,7 +52,8 @@ def m46 "Ex,y $m23(n,x) & $m23(n,y) & z=x+y":
 The problem with this is that it forces an "and" between two automata for multiplication by about n/2
 in the last step, which means that we could end up possibly squaring the number of states.
 
-METHOD 3:  The "new" Walnut uses a variation of this that avoids two variables in the quantifier:
+## Method 3
+The "new" Walnut uses a variation of this that avoids two variables in the quantifier:
 
 ```
 def m2 "z=n+n":
@@ -67,9 +70,10 @@ This can have a very big difference in computing times, particularly when the au
 computing the addition relation is slow, as is the case in "exotic" numeration systems like
 Tribonacci.
 
+## Comparison
 For example, here are some computing times for Tribonacci:
 
-METHOD 1:
+### Method 1
 
 ```
 def m2 "?msd_trib z=n+n":
@@ -120,7 +124,7 @@ def m46 "?msd_trib Ex $m45(n,x) & z=x+n":
 Total time:  514522 ms
 ```
 
-METHOD 2:
+### Method 2
 
 ```
 def m2 "?msd_trib z=n+n":
@@ -134,7 +138,7 @@ def m46 "?msd_trib Ex,y $m23(n,x) & $m23(n,y) & z=x+y":
 Total time:   47454 ms
 ```
 
-METHOD 3:
+### Method 3
 
 ```
 def m2 "?msd_trib z=n+n":
@@ -148,7 +152,8 @@ def m46 "?msd_trib Ex $m23(n,x) & $m2(x,z)":
 Total time:   24300 ms
 ```
 
-I find it difficult to estimate the savings of METHOD 2 over METHOD 3 precisely because we would need to know the structure of the resulting automata, and their number of states, for each numeration system, and I don't think this is even known for Fibonacci (although there is a conjecture for that numeration system).
+## Conclusion
+I find it difficult to estimate the savings of **method 2** over **method 3** precisely because we would need to know the structure of the resulting automata, and their number of states, for each numeration system, and I don't think this is even known for Fibonacci (although there is a conjecture for that numeration system).
 
 There might be some other approaches which would speed up things even more in practice, but it's not clear they are worth doing:
 
