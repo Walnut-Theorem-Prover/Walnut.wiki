@@ -1,3 +1,4 @@
+|--------|------------------|
 | Author | Jeffrey Shallit  |
 | Date   | February 20 2025 |
 
