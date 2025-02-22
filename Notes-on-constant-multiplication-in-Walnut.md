@@ -9,7 +9,7 @@ When you write an expression like
 $f(46*n)
 ```
 
-in Walnut how is it carried out?  "Behind the scenes" what is going on is that first an automaton of two inputs, n and x, is created, such that it accepts if and only if `x = 46*n`. If we call this automaton `$m46` then `$f(46*n)` becomes
+in Walnut how is it carried out?  "Behind the scenes" what is going on is that first an automaton of two inputs, `n` and `x`, is created, such that it accepts if and only if `x = 46*n`. If we call this automaton `$m46` then `$f(46*n)` becomes
 
 ```
 Ex $m46(n,x) & $f(x)
@@ -51,7 +51,7 @@ def m23 "Ex,y $m11(n,x) & $m12(n,y) & z=x+y":
 def m46 "Ex,y $m23(n,x) & $m23(n,y) & z=x+y":
 ```
 
-The problem with this is that it forces an "and" between two automata for multiplication by about n/2
+The problem with this is that it forces an "and" between two automata for multiplication by about $\left\lfloor \frac{n}{2} \right\lfloor$
 in the last step, which means that we could end up possibly squaring the number of states.
 
 ## Method 3
