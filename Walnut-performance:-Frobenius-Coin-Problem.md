@@ -8,8 +8,7 @@ def test2 "~ E x1 E x2 (217*x1 + 333*x2 = P) & (A R ((~ E x1 E x2 (217*x1 + 333*
 def test3 "~ E x1 E x2 (59*x1 + 244*x2 = P) & (A R ((~ E x1 E x2 (59*x1 + 244*x2 = R)) =>(R <= P)))":
 ```
 
-100 runs take a median of 1 second, with a max of 12 seconds. This compares very favorably to other, similar tools. A [2024 paper on Amaya]
-(https://link.springer.com/content/pdf/10.1007/978-3-031-65627-9_3), and [benchmarks](https://github.com/MichalHe/amaya/tree/master/benchmarks/formulae/frobenius) indicates that similar calculations (2 variables, constants increasing up to 350 ?) take a median of 3-4 seconds in Amaya (with 10% timing out, i.e., taking over 60 seconds), and 6 seconds in Lash (with 20% timing out, i.e., taking over 60 seconds). The SMT-based tools (Z3, cvc5, PRINCESS) showed much worse performance.
+100 runs take a median of 1 second, with a max of 12 seconds. This compares very favorably to other, similar tools. A [2024 paper on Amaya](https://link.springer.com/content/pdf/10.1007/978-3-031-65627-9_3) and [benchmarks](https://github.com/MichalHe/amaya/tree/master/benchmarks/formulae/frobenius) indicates that similar calculations (2 variables, constants increasing up to 350 ?) take a median of 3-4 seconds in Amaya (with 10% timing out, i.e., taking over 60 seconds), and 6 seconds in Lash (with 20% timing out, i.e., taking over 60 seconds). The SMT-based tools (Z3, cvc5, PRINCESS) showed much worse performance.
 
 As we increase the number of variables and the bounds, these Frobenius problems become significantly slower. 3 variables and a bound of 1000 yields
 ```
