@@ -7,7 +7,7 @@ The "strategy" metacommand allows different strategies for determinization of in
 
 Sometimes, due to the structure of a particular NFA, a different determinization strategy can be vastly more efficient. Several Walnut papers describe multiple-day calculations that sometimes use over a terabyte of memory, often minimizing into a small DFA.
 
-If, when running a particular calculation, you encounter a determinization that is slow or consuming more resources than you have, consider switching strategies.
+If you encounter a determinization that is slow or consuming too many resources, consider switching strategies. Implemented strategies are [Brzozowski's_algorithm](https://en.wikipedia.org/wiki/DFA_minimization#Brzozowski's_algorithm) and several new [OTF algorithms](https://github.com/jn1z/OTF/blob/main/README.md).
 
 Consider this example:
 ```[Walnut]$ def cmp "?lsd_3 Ak (k<n) => TP[t][i+k]=TP[u][j+k]"::```
@@ -24,7 +24,7 @@ We see that the following intermediate automaton takes a lot of resources, altho
         Determinized: 142311 states - 439631ms
 ```
 
-However, with OTF's CCLS, this is trivial:
+However, with OTF's **CCLS**, this is trivial:
 
 ```[Walnut]$ [strategy 3 CCLS]def cmp "?lsd_3 Ak (k<n) => TP[t][i+k]=TP[u][j+k]"::```
 ```
@@ -38,7 +38,7 @@ However, with OTF's CCLS, this is trivial:
       Determinized: 1399 states - 1166ms
 ```
 
-OTF's BRZ-CCLS is slightly slower in this case but also works:
+OTF's **BRZ-CCLS** is slightly slower in this case but also works:
 
 ```[Walnut]$ [strategy 3 BRZ-CCLS]def cmp "?lsd_3 Ak (k<n) => TP[t][i+k]=TP[u][j+k]"::```
 
@@ -60,8 +60,8 @@ Determinizing [#3, strategy: Brzozowski-CCLS]: 100 states
       Determinized: 432 states - 14728ms
 ```
 
-So which determinization strategy should you use? Unfortunately this is an unsolved problem (related to determinization being NP-complete).
-But a good rule of thumb is to try the default SC, then CCLS, then BRZ-CCLS. However, if the NFA size is very large (over say 200,000 states), then the various OTF strategies are likely not practical, and we recommend just using the BRZ strategy.
+Which determinization strategy should you use? This is an unsolved problem (related to determinization being NP-complete).
+But a rule of thumb is try the default **SC**, then **CCLS**, then **BRZ-CCLS**. **CCL**, **BRZ-CCL**, and **BRZ** are less likely to be useful, *but* if the NFA size is very large (over say 200,000 states), then the OTF strategies are likely not practical, and we recommend using **BRZ**.
 
 
 
