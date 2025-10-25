@@ -29,7 +29,7 @@ If a command is not described fully here, please see Walnut `help`, or [earlier 
 * `split`
 
 ### Custom Base Commands
-* `ost`
+* `ost` - [additional Ostrowski documentation](https://cs.uwaterloo.ca/~shallit/Walnut-2.0.pdf)
 
 ### Macro Commands
 * `macro`
