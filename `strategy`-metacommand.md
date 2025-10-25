@@ -1,3 +1,10 @@
+Several Walnut papers describe multiple-day calculations that sometimes use over a terabyte of memory, often minimizing into a small DFA.
+
+Sometimes, due to the structure of a particular NFA, a different determinization strategy can be vastly more efficient.
+If you encounter a determinization that is slow or consuming too many resources, consider switching strategies.
+
+## Strategy metacommand
+
 From Walnut `help`:
 ```
 [Walnut]$ help [strategy];
@@ -5,9 +12,7 @@ From Walnut `help`:
 The "strategy" metacommand allows different strategies for determinization of intermediate automata, rather than the default SC (Subset Construction).
 ```
 
-Sometimes, due to the structure of a particular NFA, a different determinization strategy can be vastly more efficient. Several Walnut papers describe multiple-day calculations that sometimes use over a terabyte of memory, often minimizing into a small DFA.
-
-If you encounter a determinization that is slow or consuming too many resources, consider switching strategies. Implemented strategies are [Brzozowski's_algorithm](https://en.wikipedia.org/wiki/DFA_minimization#Brzozowski's_algorithm) and several new [OTF algorithms](https://github.com/jn1z/OTF/blob/main/README.md).
+ Implemented strategies are [Brzozowski's_algorithm](https://en.wikipedia.org/wiki/DFA_minimization#Brzozowski's_algorithm) and several new [OTF algorithms](https://github.com/jn1z/OTF/blob/main/README.md).
 
 ## Example
 ```[Walnut]$ def cmp "?lsd_3 Ak (k<n) => TP[t][i+k]=TP[u][j+k]"::```
@@ -58,7 +63,10 @@ Determinizing [#3, strategy: Brzozowski-CCLS]: 100 states
 
 ## Which determinization strategy should you use?
 This is an unsolved problem (related to determinization being NP-complete).
-But a rule of thumb is try the default **SC**, then **CCLS**, then **BRZ-CCLS**. **CCL**, **BRZ-CCL**, and **BRZ** are less likely to be useful, *but* if the NFA size is very large (over say 200,000 states), then the OTF strategies are likely not practical, and we recommend using **BRZ**.
+Still, a rule of thumb is try **CCLS**, then **BRZ-CCLS**. 
+**CCL**, **BRZ-CCL**, and **BRZ** are less likely to be useful, but you can always try them.
+
+_**However**_, if the NFA size is very large (over say 200,000 states), then the OTF strategies are likely not practical, and we recommend trying **BRZ**.
 
 
 
