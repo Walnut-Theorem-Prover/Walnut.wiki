@@ -1,7 +1,7 @@
 
 ### Commands
 
-If a command is not listed here, please see Walnut `help`, or [earlier documentation](https://github.com/Walnut-Theorem-Prover/Walnut/wiki/Walnut-documentation)
+If a command is not described fully here, please see Walnut `help`, or [earlier documentation](https://github.com/Walnut-Theorem-Prover/Walnut/wiki/Walnut-documentation)
 
 ### General Automata (DFA/NFA/DFAO/NFAO) Commands
 * `alphabet`
@@ -41,8 +41,8 @@ If a command is not listed here, please see Walnut `help`, or [earlier documenta
 * `promote`
 
 ### Metacommands (added in Walnut 7)
-* `export` : Export intermediate automata to files
-* [`strategy`](https://github.com/Walnut-Theorem-Prover/Walnut/wiki/%60strategy%60-metacommand) : Choose NFA determinization strategy
+* `[export]` : Export intermediate automata to files
+* [`[strategy]`](https://github.com/Walnut-Theorem-Prover/Walnut/wiki/%60strategy%60-metacommand) : Choose NFA determinization strategy
 
 ### Walnut
 
