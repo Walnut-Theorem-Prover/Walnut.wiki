@@ -7,7 +7,7 @@ The [Walnut book](https://cs.uwaterloo.ca/~shallit/walnut-book.html) also contai
 Additionally, each version has its own documentation:
 
 * [Walnut 7](https://github.com/Walnut-Theorem-Prover/Walnut/blob/main/CHANGELOG.md) (changes and additions)
-> * [Using the `strategy` metacommand](https://github.com/Walnut-Theorem-Prover/Walnut/wiki/%60strategy%60-metacommand)
+> * [Using the `strategy` metacommand](https://github.com/Walnut-Theorem-Prover/Walnut/wiki/%60strategy%60-metacommand) This is used to choose different determinization strategies
 
 * [Walnut 6](https://cs.uwaterloo.ca/~shallit/walnut6-doc.pdf) (improved speed and memory usage, added basic automaton operations)
 
