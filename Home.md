@@ -6,5 +6,3 @@ Welcome to the Walnut wiki!
 
 [How Walnut does multiplication by constants](https://github.com/Walnut-Theorem-Prover/Walnut/wiki/Notes-on-constant-multiplication-in-Walnut)
 
-[Notes on Walnut 7 performance for the Frobenius Coin Problem](https://github.com/Walnut-Theorem-Prover/Walnut/wiki/Walnut-7-performance:-Frobenius-Coin-Problem)
-
