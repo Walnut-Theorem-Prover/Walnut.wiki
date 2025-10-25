@@ -1,0 +1,69 @@
+From Walnut `help`:
+```
+[Walnut]$ help [strategy];
+=== Help: [strategy] ===
+The "strategy" metacommand allows different strategies for determinization of intermediate automata, rather than the default SC (Subset Construction).
+```
+
+Sometimes, due to the structure of a particular NFA, a different determinization strategy can be vastly more efficient. Several Walnut papers describe multiple-day calculations that sometimes use over a terabyte of memory, often minimizing into a small DFA.
+
+If, when running a particular calculation, you encounter a determinization that is slow or consuming more resources than you have, consider switching strategies.
+
+Consider this example:
+```[Walnut]$ def cmp "?lsd_3 Ak (k<n) => TP[t][i+k]=TP[u][j+k]"::```
+
+We see that the following intermediate automaton takes a lot of resources, although it will eventually finish. In Walnut 5, this took 76 gigabytes of RAM and 2014s. In Walnut 7, this takes closer to 15 gigabytes of RAM and 440s, which still may be a lot.
+```
+      Determinizing [#3, strategy: SC]: 100 states        
+        Progress: Added 100 states - 23694 states left in queue - 23794 reachable states - 211ms
+        Progress: Added 1000 states - 71284 states left in queue - 72284 reachable states - 4205ms
+        Progress: Added 10000 states - 104511 states left in queue - 114511 reachable states - 36531ms
+        Progress: Added 20000 states - 104432 states left in queue - 124432 reachable states - 68589ms
+...
+        Progress: Added 140000 states - 2289 states left in queue - 142289 reachable states - 431361ms
+        Determinized: 142311 states - 439631ms
+```
+
+However, with OTF's CCLS, this is trivial:
+
+```[Walnut]$ [strategy 3 CCLS]def cmp "?lsd_3 Ak (k<n) => TP[t][i+k]=TP[u][j+k]"::```
+```
+     Determinizing [#3, strategy: CCLS]: 100 states
+      Calculating simulation relations; this can be resource-intensive
+      Simulation altered to 101 states
+      Found 1839 simulation relations
+        Progress: Explored 0 states - 1 states left in queue - 1 states added - 658ms
+        Progress: Explored 100 states - 415 states left in queue - 515 states added - 739ms
+        Progress: Explored 1000 states - 167 states left in queue - 1167 states added - 1013ms
+      Determinized: 1399 states - 1166ms
+```
+
+OTF's BRZ-CCLS is slightly slower in this case but also works:
+
+```[Walnut]$ [strategy 3 BRZ-CCLS]def cmp "?lsd_3 Ak (k<n) => TP[t][i+k]=TP[u][j+k]"::```
+
+```
+Determinizing [#3, strategy: Brzozowski-CCLS]: 100 states
+      Reverse -- Determinizing with strategy:CCLS.
+      Calculating simulation relations; this can be resource-intensive
+      Simulation altered to 101 states
+      Found 53 simulation relations
+        Progress: Explored 0 states - 1 states left in queue - 1 states added - 527ms
+        Progress: Explored 100 states - 648 states left in queue - 748 states added - 602ms
+        Progress: Explored 1000 states - 446 states left in queue - 1446 states added - 1083ms
+      Reverse: 1509 states - 1398ms
+      Minimizing: 1509 states.
+      Minimized:629 states - 450ms.
+      Reverse of reverse -- Determinizing with strategy:SC.
+        Progress: Added 100 states - 269 states left in queue - 369 reachable states - 2815ms
+      Reverse of reverse: 432 states - 12880ms
+      Determinized: 432 states - 14728ms
+```
+
+So which determinization strategy should you use? Unfortunately this is an unsolved problem (related to determinization being NP-complete).
+But a good rule of thumb is to try the default SC, then CCLS, then BRZ-CCLS. However, if the NFA size is very large (over say 200,000 states), then the various OTF strategies are likely not practical, and we recommend just using the BRZ strategy.
+
+
+
+
+
