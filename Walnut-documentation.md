@@ -5,7 +5,7 @@ First, previous documentation:
 The base document, about the first version of Walnut (aka Walnut 1), is [this arxiv preprint](https://arxiv.org/abs/1603.06017v2) by Hamoon Mousavi, originally written in 2016 and updated in 2021.
 
 [Walnut 7](https://github.com/Walnut-Theorem-Prover/Walnut/blob/main/CHANGELOG.md) (changes and additions)
-[strategy metacommand]
+[strategy metacommand](https://github.com/Walnut-Theorem-Prover/Walnut/wiki/%60strategy%60-metacommand)
 
 [Walnut 6](https://cs.uwaterloo.ca/~shallit/walnut6-doc.pdf) (improved speed and memory usage, added basic automaton operations)
 
