@@ -14,7 +14,7 @@ If a command is not described fully here, please see Walnut `help`, or [earlier 
 
 ### Automata (DFA/NFA) -specific commands
 * `concat`
-* `fixleadzero` and `fixtrailzero`
+* [`fixleadzero` and `fixtrailzero`](https://github.com/Walnut-Theorem-Prover/Walnut/wiki/fixleadzero-and-fixtrailzero)
 * `inf`
 * `intersect`
 * `leftquo` and `rightquo`
