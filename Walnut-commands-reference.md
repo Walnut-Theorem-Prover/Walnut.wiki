@@ -3,31 +3,36 @@
 
 If a command is not listed here, please see Walnut `help`, or [earlier documentation](https://github.com/Walnut-Theorem-Prover/Walnut/wiki/Walnut-documentation)
 
-### Automata (DFA/NFA/DFAO/NFAO) Commands
+### General Automata (DFA/NFA/DFAO/NFAO) Commands
 * `alphabet`
 * `combine`
-* `concat`
 * `convert`
 * `def` or `eval`
 * `describe`
-* `fixleadzero`
-* `fixtrailzero`
+* `reverse`
+* `transduce`
+
+### Automata (DFA/NFA) -specific commands
+* `concat`
+* `fixleadzero` and `fixtrailzero`
 * `inf`
 * `intersect`
-* `leftquo`
-* `ost`
+* `leftquo` and `rightquo`
 * `reg`
-* `reverse`
-* `rightquo`
 * `star`
 * `test`
-* `transduce`
 * `union`
 
 ### Word Automata (DFAO/NFAO) -specific Commands
 * `join`
 * `rsplit`
 * `split`
+
+### Custom Base Commands
+* `ost`
+
+### Macro Commands
+* `macro`
 
 ### Morphism Commands
 * `image`
@@ -44,5 +49,4 @@ If a command is not listed here, please see Walnut `help`, or [earlier documenta
 * `clear` or `cls` : clear screen
 * `exit` or `quit` : exit Walnut 
 * `help` : get help with commands
-* `load`
-* `macro`
+* `load` : load commands from a file
