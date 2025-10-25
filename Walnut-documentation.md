@@ -8,6 +8,7 @@ Additionally, each version has its own documentation:
 
 * [Walnut 7](https://github.com/Walnut-Theorem-Prover/Walnut/blob/main/CHANGELOG.md) (changes and additions)
 > * [Using the `strategy` metacommand](https://github.com/Walnut-Theorem-Prover/Walnut/wiki/%60strategy%60-metacommand) This is used to choose different determinization strategies
+> * [Notes on Walnut 7 performance for the Frobenius Coin Problem](https://github.com/Walnut-Theorem-Prover/Walnut/wiki/Walnut-7-performance:-Frobenius-Coin-Problem)
 
 * [Walnut 6](https://cs.uwaterloo.ca/~shallit/walnut6-doc.pdf) (improved speed and memory usage, added basic automaton operations)
 
