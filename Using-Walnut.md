@@ -1,5 +1,5 @@
 ### Prerequisites
-Walnut 7 requires JDK 21 or higher.
+Walnut 7 requires JDK 17 or higher.
 ### Building Walnut (or using releases)
 ### Running Walnut
 `walnut.sh` is used to run Walnut.
