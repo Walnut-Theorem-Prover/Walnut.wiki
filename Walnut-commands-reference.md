@@ -3,8 +3,8 @@
 
 If a command is not listed here, please see Walnut `help`, or [earlier documentation](https://github.com/Walnut-Theorem-Prover/Walnut/wiki/Walnut-documentation)
 
-* `clear`, `cls` : clear screen
-* `exit`, `quit` : exit Walnut 
+* `clear` or `cls` : clear screen
+* `exit` or `quit` : exit Walnut 
 * `help` : get help with commands
 
 ### Metacommands (added in Walnut 7)
