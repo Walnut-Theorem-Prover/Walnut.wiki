@@ -12,7 +12,7 @@ If you encounter a determinization that is slow or consuming too many resources,
 Consider this example:
 ```[Walnut]$ def cmp "?lsd_3 Ak (k<n) => TP[t][i+k]=TP[u][j+k]"::```
 
-We see that the following intermediate automaton takes a lot of resources, although it will eventually finish. In Walnut 5, this took 76 gigabytes of RAM and 2014s. In Walnut 7, this takes closer to 15 gigabytes of RAM and 440s, which still may be a lot.
+We see that the following intermediate automaton takes a lot of resources, although it will eventually finish. In Walnut 5, this took 76 gigabytes of RAM and 2000s. In Walnut 7, this takes closer to 15 gigabytes of RAM and 440s, which still may be a lot.
 ```
       Determinizing [#3, strategy: SC]: 100 states        
         Progress: Added 100 states - 23694 states left in queue - 23794 reachable states - 211ms
