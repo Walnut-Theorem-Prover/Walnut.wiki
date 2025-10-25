@@ -1,6 +1,7 @@
 ### Prerequisites
 Walnut 7 requires JDK 17 or higher.
 ### Building Walnut (or using releases)
+Run `build.sh` to build. You can run all of the tests by running `build.sh -t`.
 ### Running Walnut
 `walnut.sh` is used to run Walnut.
 ```
