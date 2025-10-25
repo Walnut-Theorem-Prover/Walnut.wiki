@@ -2,7 +2,7 @@ Here we're beginning work on a single source of documentation for Walnut.
 
 The base document, about the first version of Walnut (aka Walnut 1), is [this arxiv preprint](https://arxiv.org/abs/1603.06017v2) by Hamoon Mousavi, originally written in 2016 and updated in 2021.
 
-The [Walnut book](https://cs.uwaterloo.ca/~shallit/walnut-book.html) also contains literally dozens and dozens of applications of Walnut to various problems, with code you can just paste in verbatim and run. The first edition uses the earlier Walnut 3.7.
+The [Walnut book](https://cs.uwaterloo.ca/~shallit/walnut-book.html) also contains hundreds of applications of Walnut to various problems, with code you can paste in verbatim and run. The first edition uses the earlier Walnut 3.7.
 
 Additionally, each version has its own documentation:
 
