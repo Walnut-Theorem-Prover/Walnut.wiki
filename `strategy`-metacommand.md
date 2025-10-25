@@ -12,7 +12,7 @@ If you encounter a determinization that is slow or consuming too many resources,
 Consider this example:
 ```[Walnut]$ def cmp "?lsd_3 Ak (k<n) => TP[t][i+k]=TP[u][j+k]"::```
 
-We see that the following intermediate automaton takes a lot of resources, although it will eventually finish. In Walnut 5, this took 76 gigabytes of RAM and 2000s. In Walnut 7, this takes closer to 15 gigabytes of RAM and 440s, which still may be a lot.
+We see that the following intermediate automaton takes a lot of resources, although it will eventually finish. In Walnut 5, this took 76 gigabytes of RAM and 2000s. In Walnut 7, this takes more than 15 gigabytes of RAM and over 440s (here you see Walnut crashing on my laptop).
 ```
       Determinizing [#3, strategy: SC]: 100 states        
         Progress: Added 100 states - 23694 states left in queue - 23794 reachable states - 211ms
@@ -22,6 +22,9 @@ We see that the following intermediate automaton takes a lot of resources, altho
 ...
         Progress: Added 140000 states - 2289 states left in queue - 142289 reachable states - 431361ms
         Determinized: 142311 states - 439631ms
+        Minimizing: 142311 states.
+./walnut.sh: line 6: 215483 Killed                  java -Xmx15000M -jar build/libs/Walnut-all.jar "$@"
+
 ```
 
 However, with OTF's **CCLS**, this is trivial:
@@ -36,6 +39,8 @@ However, with OTF's **CCLS**, this is trivial:
         Progress: Explored 100 states - 415 states left in queue - 515 states added - 739ms
         Progress: Explored 1000 states - 167 states left in queue - 1167 states added - 1013ms
       Determinized: 1399 states - 1166ms
+      Minimizing: 1399 states.
+      Minimized:432 states - 383ms.
 ```
 
 OTF's **BRZ-CCLS** is slightly slower in this case but also works:
@@ -58,6 +63,8 @@ Determinizing [#3, strategy: Brzozowski-CCLS]: 100 states
         Progress: Added 100 states - 269 states left in queue - 369 reachable states - 2815ms
       Reverse of reverse: 432 states - 12880ms
       Determinized: 432 states - 14728ms
+      Minimizing: 432 states.
+      Minimized:432 states - 187ms.
 ```
 
 Which determinization strategy should you use? This is an unsolved problem (related to determinization being NP-complete).
