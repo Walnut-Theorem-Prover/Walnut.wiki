@@ -5,7 +5,6 @@ If a command is not described fully here, please see Walnut `help`, or [earlier 
 
 ### General Automata (DFA/NFA/DFAO/NFAO) Commands
 * [`alphabet`](https://github.com/Walnut-Theorem-Prover/Walnut/wiki/Command:alphabet)
-* [`combine`](https://github.com/Walnut-Theorem-Prover/Walnut/wiki/Command:combine)
 * [`convert`](https://github.com/Walnut-Theorem-Prover/Walnut/wiki/Command:convert)
 * [`def` or `eval`](https://github.com/Walnut-Theorem-Prover/Walnut/wiki/Command:def-or-eval)
 * [`describe`](https://github.com/Walnut-Theorem-Prover/Walnut/wiki/Command:describe)
@@ -13,6 +12,7 @@ If a command is not described fully here, please see Walnut `help`, or [earlier 
 * [`transduce`](https://github.com/Walnut-Theorem-Prover/Walnut/wiki/Command:transduce)
 
 ### Automata (DFA/NFA) -specific commands
+* [`combine`](https://github.com/Walnut-Theorem-Prover/Walnut/wiki/Command:combine)
 * [`concat`](https://github.com/Walnut-Theorem-Prover/Walnut/wiki/Command:concat)
 * [`fixleadzero` and `fixtrailzero`](https://github.com/Walnut-Theorem-Prover/Walnut/wiki/Command:fixleadzero-and-fixtrailzero)
 * [`inf`](https://github.com/Walnut-Theorem-Prover/Walnut/wiki/Command:inf)
@@ -25,6 +25,7 @@ If a command is not described fully here, please see Walnut `help`, or [earlier 
 
 ### Word Automata (DFAO/NFAO) -specific Commands
 * [`join`](https://github.com/Walnut-Theorem-Prover/Walnut/wiki/Command:join)
+* [`minimize`](https://github.com/Walnut-Theorem-Prover/Walnut/wiki/Command:minimize)
 * [`rsplit`](https://github.com/Walnut-Theorem-Prover/Walnut/wiki/Command:rsplit)
 * [`split`](https://github.com/Walnut-Theorem-Prover/Walnut/wiki/Command:split)
 
@@ -36,7 +37,6 @@ If a command is not described fully here, please see Walnut `help`, or [earlier 
 
 ### Morphism Commands
 * [`image`](https://github.com/Walnut-Theorem-Prover/Walnut/wiki/Command:image)
-* [`minimize`](https://github.com/Walnut-Theorem-Prover/Walnut/wiki/Command:minimize)
 * [`morphism`](https://github.com/Walnut-Theorem-Prover/Walnut/wiki/Command:morphism)
 * [`promote`](https://github.com/Walnut-Theorem-Prover/Walnut/wiki/Command:promote)
 
