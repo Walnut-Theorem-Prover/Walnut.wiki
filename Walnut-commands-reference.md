@@ -4,41 +4,41 @@
 If a command is not described fully here, please see Walnut `help`, or [earlier documentation](https://github.com/Walnut-Theorem-Prover/Walnut/wiki/Walnut-documentation)
 
 ### General Automata (DFA/NFA/DFAO/NFAO) Commands
-* `alphabet`
-* `combine`
-* `convert`
-* `def` or `eval`
-* `describe`
-* `reverse`
-* `transduce`
+* [`alphabet`]
+* [`combine`]
+* [`convert`]
+* [`def` or `eval`]
+* [`describe`]
+* [`reverse`]
+* [`transduce`]
 
 ### Automata (DFA/NFA) -specific commands
-* `concat`
-* [`fixleadzero` and `fixtrailzero`](https://github.com/Walnut-Theorem-Prover/Walnut/wiki/fixleadzero-and-fixtrailzero)
-* `inf`
-* `intersect`
-* `leftquo` and `rightquo`
-* `reg`
-* `star`
-* `test`
-* `union`
+* [`concat`]
+* [`fixleadzero` and `fixtrailzero`](https://github.com/Walnut-Theorem-Prover/Walnut/wiki/Command:fixleadzero-and-fixtrailzero)
+* [`inf`]
+* [`intersect`]
+* [`leftquo` and `rightquo`]
+* [`reg`]
+* [`star`]
+* [`test`]
+* [`union`]
 
 ### Word Automata (DFAO/NFAO) -specific Commands
-* `join`
-* `rsplit`
-* `split`
+* [`join`]
+* [`rsplit`]
+* [`split`]
 
 ### Custom Base Commands
 * [`ost`](https://github.com/Walnut-Theorem-Prover/Walnut/wiki/Command:-ost)
 
 ### Macro Commands
-* `macro`
+* [`macro`]
 
 ### Morphism Commands
-* `image`
-* `minimize`
-* `morphism`
-* `promote`
+* [`image`]
+* [`minimize`]
+* [`morphism`]
+* [`promote`]
 
 ### Metacommands
 * `[export]` : Export intermediate automata to files
