@@ -41,7 +41,7 @@ If a command is not described fully here, please see Walnut `help`, or [earlier 
 * [`promote`](https://github.com/Walnut-Theorem-Prover/Walnut/wiki/Command:promote)
 
 ### Metacommands
-* [`[export]`]((https://github.com/Walnut-Theorem-Prover/Walnut/wiki/Metacommand:export) : Export intermediate automata to files
+* [`[export]`](https://github.com/Walnut-Theorem-Prover/Walnut/wiki/Metacommand:export) : Export intermediate automata to files
 * [`[strategy]`](https://github.com/Walnut-Theorem-Prover/Walnut/wiki/%60strategy%60-metacommand) : Choose NFA determinization strategy
 
 ### File commands
