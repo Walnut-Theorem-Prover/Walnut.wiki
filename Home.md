@@ -1,6 +1,6 @@
 Welcome to the Walnut wiki!
 
-[Using Walnut]((https://github.com/Walnut-Theorem-Prover/Walnut/wiki/Using-Walnut)
+[Using Walnut](https://github.com/Walnut-Theorem-Prover/Walnut/wiki/Using-Walnut)
 
 [Other Documentation for Walnut](https://github.com/Walnut-Theorem-Prover/Walnut/wiki/Walnut-documentation)
 
