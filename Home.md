@@ -1,11 +1,13 @@
 Walnut is free software (written in Java) for deciding first-order statements about the non-negative integers, phrased in an extension of [Presburger arithmetic](https://en.wikipedia.org/wiki/Presburger_arithmetic) called [Buchi arithmetic](https://en.wikipedia.org/wiki/B%C3%BCchi_arithmetic). It can be used to provide rigorous proofs or disproofs of hundreds of assertions in combinatorics on words, number theory, and other areas of discrete mathematics. It can handle a wide variety of problems, and has been used to disprove false claims in the literature, as well as solve open problems. 
 
-### Using and Developing Walnut
+### Using Walnut
 
 [Using Walnut](https://github.com/Walnut-Theorem-Prover/Walnut/wiki/1.-Using-Walnut)
 * This includes the [Walnut commands reference](https://github.com/Walnut-Theorem-Prover/Walnut/wiki/Walnut-commands-reference)
 
 [Other Documentation for Walnut](https://github.com/Walnut-Theorem-Prover/Walnut/wiki/Walnut-documentation)
+
+### Developing Walnut
 
 [Developing Walnut](https://github.com/Walnut-Theorem-Prover/Walnut/wiki/Developing-Walnut)
 * [Walnut file format](https://github.com/Walnut-Theorem-Prover/Walnut/wiki/Walnut-file-format)
