@@ -11,6 +11,7 @@ Walnut is free software (written in Java) for deciding first-order statements ab
 
 [Developing Walnut](https://github.com/Walnut-Theorem-Prover/Walnut/wiki/Developing-Walnut)
 * [Walnut file format](https://github.com/Walnut-Theorem-Prover/Walnut/wiki/Walnut-file-format)
+* [Other supported file formats](https://github.com/Walnut-Theorem-Prover/Walnut/wiki/Other-supported-file-formats)
 
 ### Miscellaneous
 * [Normalization of expansions in exotic numeration systems](https://github.com/Walnut-Theorem-Prover/Walnut/wiki/Normalization-of-expansions-in-more-exotic-numeration-systems)
