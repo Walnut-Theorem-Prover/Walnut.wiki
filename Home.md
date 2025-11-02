@@ -8,6 +8,7 @@ Walnut is free software (written in Java) for deciding first-order statements ab
 [Other Documentation for Walnut](https://github.com/Walnut-Theorem-Prover/Walnut/wiki/Walnut-documentation)
 
 [Developing Walnut](https://github.com/Walnut-Theorem-Prover/Walnut/wiki/Developing-Walnut)
+* [Walnut file format](https://github.com/Walnut-Theorem-Prover/Walnut/wiki/Walnut-file-format)
 
 ### Miscellaneous
 * [Normalization of expansions in exotic numeration systems](https://github.com/Walnut-Theorem-Prover/Walnut/wiki/Normalization-of-expansions-in-more-exotic-numeration-systems)
