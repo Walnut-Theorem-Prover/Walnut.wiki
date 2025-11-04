@@ -63,10 +63,10 @@ Determinizing [#3, strategy: Brzozowski-CCLS]: 100 states
 
 ## Which determinization strategy should you use?
 This is an unsolved problem (related to determinization being NP-complete).
-Still, a rule of thumb is try **CCLS**, then **BRZ-CCLS**. 
-**CCL**, **BRZ-CCL**, and **BRZ** are less likely to be useful, but you can always try them.
+Still, a rule of thumb is try **CCLS**, then **BRZ-CCLS**.
+If the simulation step takes too long (sometimes with large NFAs), **CCL**, **BRZ-CCL**, and **BRZ** may be better options.
 
-_**However**_, if the NFA size is very large (over say 200,000 states), then the OTF strategies are likely not practical, and we recommend trying **BRZ**.
+If the NFA size is _very_ large (over say 300,000 states), then the OTF strategies are likely not practical, and we recommend trying **BRZ**.
 
 
 
