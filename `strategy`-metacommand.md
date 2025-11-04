@@ -1,4 +1,4 @@
-Several Walnut papers describe multiple-day calculations that sometimes use over a terabyte of memory, often minimizing into a small DFA.
+Several Walnut papers describe determinizations of intermediate automata that sometimes take multiple days and use over a terabyte of memory, often minimizing into a small DFA.
 
 Sometimes, due to the structure of a particular NFA, a different determinization strategy can be vastly more efficient.
 If you encounter a determinization that is slow or consuming too many resources, consider switching strategies.
