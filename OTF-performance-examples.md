@@ -10,7 +10,7 @@ Note that several of these perform much better in more recent versions of Walnut
 * `jaef` from [https://arxiv.org/abs/2503.01026](https://arxiv.org/abs/2503.01026)
   * ~275s, ~70GB with OTF-CCLS, versus *array overflow* with Subset Construction
 * `pisotfaceeq` from [https://arxiv.org/abs/2206.01776](https://arxiv.org/abs/2206.01776)
-  * <1000s, < 50GB with BRZ, OTF-BRZ, or OTF-BRZS, versus *unkown* with hours and 5TB with Subset Construction
+  * <1,000s, < 50GB with BRZ, OTF-BRZ, or OTF-BRZS, versus *unknown* with hours and 5TB with Subset Construction
 * `pisotlargepow` from [https://arxiv.org/abs/2206.01776](https://arxiv.org/abs/2206.01776)
   * <10s, < 16GB with OTF-CCLS, versus 1,200s and 90GB with Subset Construction
 * `testXXXX` systems from [https://arxiv.org/abs/2310.15064](https://arxiv.org/abs/2310.15064)
