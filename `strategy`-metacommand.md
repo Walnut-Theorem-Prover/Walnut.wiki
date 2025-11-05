@@ -1,7 +1,7 @@
 Several Walnut papers describe determinizations of intermediate automata that sometimes take multiple days and use over a terabyte of memory, often minimizing into a small DFA.
 
 Sometimes, due to the structure of a particular NFA, a different determinization strategy can be vastly more efficient.
-For example, the [OTF algorithms](https://arxiv.org/abs/2505.10319) have been known to solve some Walnut calculations 100x faster and with 100x less resources than with the standard Subset Construction.
+For example, the [OTF algorithms](https://arxiv.org/abs/2505.10319) have been known to solve some Walnut calculations 100x faster and with 100x less resources than with the standard Subset Construction ([OTF performance examples](https://github.com/Walnut-Theorem-Prover/Walnut/wiki/OTF-performance-examples)).
 If you encounter a determinization that is slow or consuming too many resources, consider switching strategies.
 
 ## Strategy metacommand
