@@ -4,18 +4,19 @@ The [Walnut book](https://cs.uwaterloo.ca/~shallit/walnut-book.html) also contai
 
 Additionally, each version has its own documentation:
 
-* [Walnut 7](https://github.com/Walnut-Theorem-Prover/Walnut/blob/main/CHANGELOG.md) (changes and additions)
-> * [Using the `strategy` metacommand](https://github.com/Walnut-Theorem-Prover/Walnut/wiki/%60strategy%60-metacommand) This is used to choose different determinization strategies
+* Walnut 7 - improved speed and memory usage, Sessions, automata trimming, Metacommands (including OTF)
+  * [CHANGELOG](https://github.com/Walnut-Theorem-Prover/Walnut/blob/main/CHANGELOG.md)
+  * [Using the `strategy` metacommand](https://github.com/Walnut-Theorem-Prover/Walnut/wiki/%60strategy%60-metacommand) This is used to choose different determinization strategies such as OTF
 
-* [Walnut 6](https://cs.uwaterloo.ca/~shallit/walnut6-doc.pdf) (improved speed and memory usage, added basic automaton operations)
+* [Walnut 6](https://cs.uwaterloo.ca/~shallit/walnut6-doc.pdf) - improved speed and memory usage, added basic automaton operations
 
-* [Walnut 5](https://cs.uwaterloo.ca/~shallit/walnut-5-doc.txt) (support for transducers)
+* [Walnut 5](https://cs.uwaterloo.ca/~shallit/walnut-5-doc.txt) - support for transducers
 
-* [Walnut 4](https://cs.uwaterloo.ca/~shallit/Walnut4-Documentation.txt) (support for queries over Z instead of N)
+* [Walnut 4](https://cs.uwaterloo.ca/~shallit/Walnut4-Documentation.txt) - support for queries over Z instead of N
 
-* [Walnut 3](https://cs.uwaterloo.ca/~shallit/Walnut3-NewCommands.pdf) (provides regular expressions for k-tuples of strings; combine DFA's into a DFAO; convert uniform morphism to a DFAO, etc.)
+* [Walnut 3](https://cs.uwaterloo.ca/~shallit/Walnut3-NewCommands.pdf) - provides regular expressions for k-tuples of strings; combine DFA's into a DFAO; convert uniform morphism to a DFAO, etc.
 
-* [Walnut 2](https://cs.uwaterloo.ca/~shallit/Walnut-2.0.pdf) (provides support for the Ostrowski numeration systems) 
+* Walnut 2 - support for the Ostrowski numeration systems; [detailed description of Ostrowski enhancement](https://cs.uwaterloo.ca/~shallit/Walnut-2.0.pdf)
 
 
 
