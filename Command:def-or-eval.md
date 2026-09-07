@@ -12,4 +12,25 @@ In previous versions of Walnut, word automata names in eval/def commands could n
 
 	def test ".AUTOMATON[n] = @1";
 	
+There is also a "headless mode" option, if you don't wish to save the automaton. For example,
+
+	def "E x x > x+1";
+
+will not create an automaton file, but will still build and evaluate. Headless eval/def can also print the output of a word automaton or word expression directly. For example:
+
+	def "F[1]";
+
+prints the value `F[1]`.
+
+To print an expression over a finite range of values, place one or more variable bindings before the quoted expression. Ranges are inclusive. For example:
+
+	def n=1..10 "F[n]";
+	def n=1..10 "F[2*n+5]";
+
+For an ordinary automaton, the corresponding Boolean values are printed as 0 and 1. All free variables of the expression must be bound. Multiple bindings give multidimensional output, which is displayed as indented slices. For example:
+
+	def i=1..10 j=2..5 k=1..4 "multi_example[i][j][k]";
+
+A binding may also specify a single value, for example n=5.
+
 Please refer to section 7 of the [Arxiv manual](https://arxiv.org/abs/1603.06017v2) for a more detailed description of the "def"/"eval" commands and what one can do with them.
